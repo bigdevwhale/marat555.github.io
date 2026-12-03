@@ -23,7 +23,7 @@ It's free, with no ads and no account, and your steps stay on your phone. This i
 
 One book is in your hand, and all your steps go into it. The main screen shows where you are: the stage, the kilometres to the next one, today's steps. Put the book aside and take another – the bookmark stays where you left off. The phone's own step counter does the counting, in the background too, and a watch or a band can join through Health Connect. When both count, the day takes the larger number, so nothing is counted twice.
 
-{% include figure.html path="blog/pagewalker-post/shot-1.jpg" caption="David Copperfield on the road to Dover, stage six of nine." %}
+{% include figure.html path="blog/pagewalker-post/shot-1.jpg" caption="Dorothy and her friends at the Kalidahs' ditch, stage six of ten." %}
 
 ### A page for every stage
 
