@@ -45,7 +45,7 @@ A second bookmark on the map shows where the hero would be at their own pace. St
 
 ### The walking diary
 
-A lantern lights up for every day you reach your goal, and the lanterns make a streak. There are also the last 30 days, a calendar, the hours and weekdays you walk most, your records, and «These steps could have taken you…».
+A lantern lights up for every day you reach your goal, and the lanterns make a streak. There are also the last 30 days, a calendar, the hours and weekdays you walk most, your records, and «These steps would have walked…»: how far the same steps would take you along other roads.
 
 {% include figure.html path="blog/pagewalker-post/shot-4.jpg" caption="A streak of lanterns and the last 30 days." %}
 
