@@ -55,6 +55,8 @@ Letters arrive from the towns along the way, and Mara remembers Jan, the old lam
 
 Hearth is for the story. Road is a fair fight. On Storm the guards hit hard, and you win a lot of fights on your last few points of health. You can switch in the pause menu at any time. A bot plays every road on each difficulty in the tests to keep them that way.
 
+Every picture is drawn in pen and ink with watercolour, like pages from a travel sketchbook, and the screens are paper cards outlined in ink. At night there is a dark theme; the game follows the phone's setting, and you can switch it in the pause menu.
+
 The pictures were painted by a neural network from our descriptions. The game is made in Godot.
 
 ## Get it
